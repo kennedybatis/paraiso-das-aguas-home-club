@@ -1,2 +1,5 @@
-# paraiso-das-aguas-home-club
-Site institucional Paraíso das Águas Home Club
+# Paraíso das Águas Home Club
+
+Site institucional — Home Club às margens do Rio Pirizal, Guaratuba/PR.
+
+**Frase-mãe:** Onde a natureza abraça a vida em família.
