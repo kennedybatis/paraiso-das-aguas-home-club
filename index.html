@@ -412,7 +412,10 @@ footer em{font-family:var(--display);color:var(--areia-clara);font-size:1.2rem;d
 
 <script>
 /* Troque pelo número do comercial (DDI+DDD+número, só dígitos) */
-const WHATSAPP = "5547933847001";
+/* Rodízio comercial: cada visitante fica sempre com o mesmo número */
+const WHATSAPPS = ["5547933847001", "5511978978413"];
+let WHATSAPP;
+try{const k='pda_wa';let i=localStorage.getItem(k);if(i===null||!WHATSAPPS[+i]){i=Math.floor(Math.random()*WHATSAPPS.length);localStorage.setItem(k,i)}WHATSAPP=WHATSAPPS[+i]}catch(e){WHATSAPP=WHATSAPPS[Math.floor(Math.random()*WHATSAPPS.length)]}
 
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
